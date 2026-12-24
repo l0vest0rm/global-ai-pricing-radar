@@ -24,15 +24,20 @@ const BRAND_LABELS = {
 const PLAN_LABELS = {
   plus: 'Plus',
   pro: 'Pro',
+  'pro-annual': 'Pro 年付',
   pro100: 'Pro 100',
   pro200: 'Pro 200',
   'team-business': 'Business (原 Team)',
   'codex-credits': 'Codex Credits',
   max5x: 'Max 5x',
+  'max-5x': 'Max 5x',
   max20x: 'Ultra / Max 20x',
+  'max-20x': 'Ultra / Max 20x',
+  ultra: 'Ultra',
   ultra5x: 'Ultra 5x',
   ultra20x: 'Ultra 20x',
   super: 'SuperGrok',
+  supergrok: 'SuperGrok',
   go: 'Go',
 };
 
@@ -62,6 +67,7 @@ const REGION_LABELS = {
   DE: '德国 (DE)',
   CA: '加拿大 (CA)',
   AU: '澳大利亚 (AU)',
+  NZ: '新西兰 (NZ)',
   KR: '韩国 (KR)',
 };
 
