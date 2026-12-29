@@ -2,7 +2,7 @@
 
 > 中立、去商家名的海外 AI 订阅全球价格监测仓库：追踪 **ChatGPT (Go / Plus / Pro 100 / Pro 200 / Business)**、**Claude (Pro / Max 5x / Ultra 20x)**、**Google AI (Pro / Ultra 5x / 20x)** 与 **SuperGrok** 在全球多地区官网 / App Store / Google Play 的官方公开定价汇率折算，以及第三方代充 / 成品号匿名单价区间。
 >
-> 实时含手续费明细与 7D/30D/90D 价格走势请直达数据源 **[Ping4U 全球官方订阅地区价](https://ping4u.cc/market/official-prices)** 与 **[Ping4U AI 实时比价](https://ping4u.cc/market)**。
+> 实时含手续费明细与 7D/30D/90D 价格走势请直达数据源 **[Ping4U 全球官方订阅地区价](https://ping4u.cc/market/official-prices?utm_source=github&utm_medium=global-ai-pricing-radar&utm_campaign=readme)**、**[Ping4U AI 实时比价](https://ping4u.cc/market?utm_source=github&utm_medium=global-ai-pricing-radar&utm_campaign=readme)** 与 **[订阅 vs API 回本计算器](https://ping4u.cc/calculator/subscription-vs-api?utm_source=github&utm_medium=global-ai-pricing-radar&utm_campaign=readme)**。
 
 ---
 
@@ -10,12 +10,13 @@
 
 | 你想解决什么问题？ | 实时数据与实操入口 |
 | :--- | :--- |
-| 查 ChatGPT Plus / Pro / Business 全球哪区官价最便宜（菲/土/印/埃/日/美） | [ChatGPT 全球官方地区价](https://ping4u.cc/market/official-prices/chatgpt) · [ChatGPT Plus / 代充比价](https://ping4u.cc/market/brands/chatgpt/plans/plus) |
-| 查 Claude Pro / Max 5x / Ultra 20x 官方地区价与代充区间 | [Claude 全球官方地区价](https://ping4u.cc/market/official-prices/claude) · [Claude Max 5x 比价](https://ping4u.cc/market/brands/claude/plans/max5x) |
-| 查 Google AI Pro / Ultra 5x / 20x 全球低价区与回本测算 | [Gemini 全球官方地区价](https://ping4u.cc/market/official-prices/gemini) · [Gemini Ultra 20x 比价](https://ping4u.cc/market/brands/gemini/plans/ultra20x) |
-| 国内卡 / 支付宝买美区 Apple 礼品卡自充教程（防拒付） | [ChatGPT / Claude 付款被拒与内购指南](https://ping4u.cc/article/chatgpt-claude-payment-guide) |
-| 菲区/埃区低价转区与低价 Business (原 Team) 拼车风控真相 | [低价区与 Business/Team 拼车风险实测](https://ping4u.cc/article/chatgpt-cheap-region-team-risk) |
-| 下单或开号前 5 秒测本机真实出口 IP / DNS / IPv6 泄露 | [Ping4U 零后端 IP 纯净度体检](https://ping4u.cc/ip) |
+| 查 ChatGPT Plus / Pro 100 / Pro 200 / Business 全球哪区官价最便宜 | [ChatGPT 全球官方地区价](https://ping4u.cc/market/official-prices/chatgpt?utm_source=github&utm_medium=global-ai-pricing-radar&utm_campaign=readme) · [ChatGPT Plus / 代充比价](https://ping4u.cc/market/brands/chatgpt/plans/plus?utm_source=github&utm_medium=global-ai-pricing-radar&utm_campaign=readme) |
+| 查 Claude Pro / Max 5x / Ultra 20x 官方地区价与代充区间 | [Claude 全球官方地区价](https://ping4u.cc/market/official-prices/claude?utm_source=github&utm_medium=global-ai-pricing-radar&utm_campaign=readme) · [Claude Max 5x 比价](https://ping4u.cc/market/brands/claude/plans/max5x?utm_source=github&utm_medium=global-ai-pricing-radar&utm_campaign=readme) |
+| 查 Google AI Pro / Ultra 5x / 20x 全球低价区与回本测算 | [Gemini 全球官方地区价](https://ping4u.cc/market/official-prices/gemini?utm_source=github&utm_medium=global-ai-pricing-radar&utm_campaign=readme) · [Gemini Ultra 5x 比价](https://ping4u.cc/market/brands/gemini/plans/ultra5x?utm_source=github&utm_medium=global-ai-pricing-radar&utm_campaign=readme) |
+| 算清自己该买官方订阅还是走高缓存 API 中转 / DeepSeek V4 | [AI 订阅 vs API 中转回本计算器](https://ping4u.cc/calculator/subscription-vs-api?utm_source=github&utm_medium=global-ai-pricing-radar&utm_campaign=readme) · [API 中转站测速榜](https://ping4u.cc/api-transit?utm_source=github&utm_medium=global-ai-pricing-radar&utm_campaign=readme) |
+| 国内卡 / 支付宝买美区 Apple 礼品卡自充教程（防拒付） | [ChatGPT / Claude 付款被拒与内购指南](https://ping4u.cc/article/chatgpt-claude-payment-guide?utm_source=github&utm_medium=global-ai-pricing-radar&utm_campaign=readme) |
+| 日抛号 / 成品号 / 家庭组拼车与原号代充真实风险对比 | [五种交付形态风控与成本对比](https://ping4u.cc/article/ai-subscription-topup-vs-account-vs-daily-disposable-guide?utm_source=github&utm_medium=global-ai-pricing-radar&utm_campaign=readme) |
+| 下单或开号前 5 秒测本机真实出口 IP / DNS / IPv6 泄露 | [Ping4U 零后端 IP 纯净度体检](https://ping4u.cc/ip?utm_source=github&utm_medium=global-ai-pricing-radar&utm_campaign=readme) · [Ping4U AI Labs](https://ping4u.cc/lab?utm_source=github&utm_medium=global-ai-pricing-radar&utm_campaign=readme) |
 
 ---
 
