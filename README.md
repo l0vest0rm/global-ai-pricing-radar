@@ -24,20 +24,20 @@
 > 数据源：`https://ping4u.cc/api/public/seo-summary.json`（GitHub Actions 每 12 小时自动刷新；不同结算区、商店渠道及免税州账单地址会导致实际扣款略有差异，请点击每行链接核对完整原币与汇率时间）。
 
 <!-- AUTO-OFFICIAL:START -->
-> 快照时间：`2026-12-28T22:36:02Z` ｜ 参考汇率日期：`2026-12-28` ｜ 来源：[Ping4U 官方订阅地区价](https://ping4u.cc/market/official-prices)
+> 快照时间：`2026-12-29T07:17:57Z` ｜ 参考汇率日期：`2026-12-29` ｜ 来源：[Ping4U 官方订阅地区价](https://ping4u.cc/market/official-prices)
 
 | 品牌 | 套餐档位 | 监测最低区 | 渠道 | 原币标价 | 约合人民币 | 实时明细 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ChatGPT** | Go | 埃及 (EG) | Web 官网 | `EGP 192.98` | **约 ¥23.94** | [核对全区价 →](https://ping4u.cc/market/official-prices/chatgpt/eg) |
-| **ChatGPT** | Plus | 菲律宾 (PH) | App Store (iOS) | `PHP 999` | **约 ¥104.14** | [核对全区价 →](https://ping4u.cc/market/official-prices/chatgpt/ph) |
-| **ChatGPT** | Pro | 菲律宾 (PH) | Web 官网 | `PHP 8,919.64` | **约 ¥929.82** | [核对全区价 →](https://ping4u.cc/market/official-prices/chatgpt/ph) |
-| **Claude** | Ultra / Max 20x | 新西兰 (NZ) | Web 官网 | `NZD 347.83` | **约 ¥1252.96** | [核对全区价 →](https://ping4u.cc/market/official-prices/claude/plans/max-20x) |
-| **Claude** | Max 5x | 新西兰 (NZ) | Web 官网 | `NZD 173.91` | **约 ¥626.46** | [核对全区价 →](https://ping4u.cc/market/official-prices/claude/plans/max-5x) |
-| **Claude** | Pro 年付 | 埃及 (EG) | App Store (iOS) | `EGP 9,999.99` | **约 ¥1240.76** | [核对全区价 →](https://ping4u.cc/market/official-prices/claude/eg) |
-| **Claude** | Pro | 巴基斯坦 (PK) | App Store (iOS) | `PKR 4,900` | **约 ¥118.38** | [核对全区价 →](https://ping4u.cc/market/official-prices/claude/pk) |
-| **Gemini / Google AI** | Pro | 印尼 (ID) | Web 官网 | `IDR 309,000` | **约 ¥112.11** | [核对全区价 →](https://ping4u.cc/market/official-prices/gemini/id) |
-| **Gemini / Google AI** | Ultra | 埃及 (EG) | Web 官网 | `EGP 8,799.99` | **约 ¥1091.87** | [核对全区价 →](https://ping4u.cc/market/official-prices/gemini/eg) |
-| **Grok** | SuperGrok | 加拿大 (CA) | App Store (iOS) | `CAD 41.99` | **约 ¥195.55** | [核对全区价 →](https://ping4u.cc/market/official-prices/grok/plans/supergrok) |
+| **ChatGPT** | Go | 埃及 (EG) | Web 官网 | `EGP 192.98` | **约 ¥23.93** | [核对全区价 →](https://ping4u.cc/market/official-prices/chatgpt/eg) |
+| **ChatGPT** | Plus | 菲律宾 (PH) | App Store (iOS) | `PHP 999` | **约 ¥103.84** | [核对全区价 →](https://ping4u.cc/market/official-prices/chatgpt/ph) |
+| **ChatGPT** | Pro | 菲律宾 (PH) | Web 官网 | `PHP 8,919.64` | **约 ¥927.11** | [核对全区价 →](https://ping4u.cc/market/official-prices/chatgpt/ph) |
+| **Claude** | Ultra / Max 20x | 新西兰 (NZ) | Web 官网 | `NZD 347.83` | **约 ¥1251.00** | [核对全区价 →](https://ping4u.cc/market/official-prices/claude/plans/max-20x) |
+| **Claude** | Max 5x | 新西兰 (NZ) | Web 官网 | `NZD 173.91` | **约 ¥625.48** | [核对全区价 →](https://ping4u.cc/market/official-prices/claude/plans/max-5x) |
+| **Claude** | Pro 年付 | 埃及 (EG) | App Store (iOS) | `EGP 9,999.99` | **约 ¥1240.20** | [核对全区价 →](https://ping4u.cc/market/official-prices/claude/eg) |
+| **Claude** | Pro | 巴基斯坦 (PK) | App Store (iOS) | `PKR 4,900` | **约 ¥118.34** | [核对全区价 →](https://ping4u.cc/market/official-prices/claude/pk) |
+| **Gemini / Google AI** | Pro | 印尼 (ID) | Web 官网 | `IDR 309,000` | **约 ¥112.03** | [核对全区价 →](https://ping4u.cc/market/official-prices/gemini/id) |
+| **Gemini / Google AI** | Ultra | 埃及 (EG) | Web 官网 | `EGP 8,799.99` | **约 ¥1091.38** | [核对全区价 →](https://ping4u.cc/market/official-prices/gemini/eg) |
+| **Grok** | SuperGrok | 加拿大 (CA) | App Store (iOS) | `CAD 41.99` | **约 ¥195.47** | [核对全区价 →](https://ping4u.cc/market/official-prices/grok/plans/supergrok) |
 <!-- AUTO-OFFICIAL:END -->
 
 ---
@@ -47,21 +47,21 @@
 > **中立声明**：本仓库不展示任何第三方商家名称、购买链接或佣金推广，不背书任何代充渠道；以下仅为匿名化样本区间，**不同交付方式（代充 / 成品号 / 拼车）、是否限新号及售后质保口径不可直接横向低价对比**，请务必点击对应档位查看含手续费明细与条件标签。
 
 <!-- AUTO-MARKET:START -->
-> 快照时间：`2026-12-28T22:36:02Z` ｜ 口径：仅统计去商家名、剔除占位定金与灰产后的公开样本区间（未逐一展开手续费与限定条件，请点右侧链接核对）
+> 快照时间：`2026-12-29T07:17:57Z` ｜ 口径：仅统计去商家名、剔除占位定金与灰产后的公开样本区间（未逐一展开手续费与限定条件，请点右侧链接核对）
 
 | 品牌与档位 | 样本数 | 匿名商家数 | 参考区间 (CNY) | 口径说明 | 含费明细 |
 | :--- | :---: | :---: | :--- | :--- | :--- |
-| **ChatGPT Plus** | 29+ | 25 | ¥15.86 – ¥116.39 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/chatgpt/plans/plus) |
-| **ChatGPT Pro 200** | 27+ | 26 | ¥826.06 – ¥1102.10 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/chatgpt/plans/pro200) |
-| **ChatGPT Pro 100** | 27+ | 23 | ¥603.32 – ¥658.17 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/chatgpt/plans/pro100) |
-| **ChatGPT Business (原 Team)** | 50+ | 25 | ¥19.19 – ¥41.20 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/chatgpt/plans/team-business) |
-| **ChatGPT Codex Credits** | 30+ | 24 | ¥3.07 – ¥85.49 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/chatgpt/plans/codex-credits) |
-| **Claude Pro** | 19+ | 16 | ¥139.05 – ¥282.90 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/claude/plans/pro) |
-| **Claude Max 5x** | 34+ | 28 | ¥597.40 – ¥1236.00 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/claude/plans/max5x) |
-| **Claude Ultra / Max 20x** | 30+ | 24 | ¥803.40 – ¥2369.00 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/claude/plans/max20x) |
-| **Gemini / Google AI Pro** | 25+ | 19 | ¥41.19 – ¥118.22 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/gemini/plans/pro) |
-| **Gemini / Google AI Ultra 20x** | 23+ | 23 | ¥1307.07 – ¥1452.30 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/gemini/plans/ultra20x) |
-| **Grok SuperGrok** | 38+ | 23 | ¥185.40 – ¥883.74 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/grok/plans/super) |
+| **ChatGPT Plus** | 30+ | 29 | ¥108.28 – ¥117.94 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/chatgpt/plans/plus) |
+| **ChatGPT Pro 200** | 31+ | 31 | ¥981.74 – ¥1230.00 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/chatgpt/plans/pro200) |
+| **ChatGPT Pro 100** | 29+ | 26 | ¥599.26 – ¥658.17 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/chatgpt/plans/pro100) |
+| **ChatGPT Business (原 Team)** | 49+ | 39 | ¥18.54 – ¥378.87 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/chatgpt/plans/team-business) |
+| **ChatGPT Codex Credits** | 34+ | 34 | ¥71.31 – ¥103.00 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/chatgpt/plans/codex-credits) |
+| **Claude Pro** | 34+ | 31 | ¥129.00 – ¥282.90 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/claude/plans/pro) |
+| **Claude Max 5x** | 41+ | 37 | ¥597.40 – ¥1236.00 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/claude/plans/max5x) |
+| **Claude Ultra / Max 20x** | 42+ | 36 | ¥803.40 – ¥2369.00 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/claude/plans/max20x) |
+| **Gemini / Google AI Pro** | 24+ | 23 | ¥97.66 – ¥124.65 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/gemini/plans/pro) |
+| **Gemini / Google AI Ultra 20x** | 43+ | 42 | ¥1110.24 – ¥1452.30 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/gemini/plans/ultra20x) |
+| **Grok SuperGrok** | 47+ | 30 | ¥185.40 – ¥883.74 | 当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准 | [查看明细 →](https://ping4u.cc/market/brands/grok/plans/super) |
 <!-- AUTO-MARKET:END -->
 
 ---
