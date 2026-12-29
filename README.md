@@ -97,6 +97,7 @@ node --test scripts/refresh.test.mjs
 
 ## 相关仓库与开源工具
 
+- **[Ping4U AI Labs 开源工具商店](https://ping4u.cc/lab)**：汇总 Ping4U 官方自研开源工具（PingTodo、`mcpd`）与零后端在线诊断集（API 中转 Key 验真、报错速查、本机 IP 体检）
 - **API 中转站倍率、Prompt Caching 与 10 大客户端配置手册**：`ai-api-relay-benchmark`（配合 [Ping4U API 中转站测速榜](https://ping4u.cc/api-transit)）
 - **AI 分流规则（Clash / Surge / Sing-box）与 55+ 报错码速查**：`ai-split-tunnel-and-antiban-kit`（配合 [Ping4U IP 体检](https://ping4u.cc/ip) 与 [报错速查](https://ping4u.cc/errors)）
 - **跨端 Coding Agent 工作空间（Mac/Win/iOS/Android 手机远控 Claude Code / Codex / OpenCode）**：[Ping4U（R2D Code 客户端）](https://ping4u.cc/ping4u/)
