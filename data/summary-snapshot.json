@@ -19,16 +19,16 @@
     "station_count": 43,
     "url": "https://ping4u.cc/api-transit"
   },
-  "generated_at": "2026-12-30T06:42:35Z",
+  "generated_at": "2026-12-30T19:39:24Z",
   "market": {
     "plans": [
       {
         "brand": "chatgpt",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
-        "max_minor": 11742,
+        "max_minor": 11639,
         "merchant_count": 45,
-        "min_minor": 10784,
+        "min_minor": 1329,
         "paginated": true,
         "plan": "plus",
         "sample_count": 50,
@@ -50,9 +50,9 @@
         "brand": "chatgpt",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
-        "max_minor": 65817,
-        "merchant_count": 46,
-        "min_minor": 59813,
+        "max_minor": 65920,
+        "merchant_count": 47,
+        "min_minor": 59418,
         "paginated": true,
         "plan": "pro100",
         "sample_count": 50,
@@ -64,7 +64,7 @@
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
         "max_minor": 37887,
         "merchant_count": 36,
-        "min_minor": 1919,
+        "min_minor": 1700,
         "paginated": true,
         "plan": "team-business",
         "sample_count": 50,
@@ -73,20 +73,42 @@
       {
         "brand": "chatgpt",
         "currency": "CNY",
-        "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
+        "disclaimer": "当前推荐首批单档代充报价，min_minor 和 max_minor 为不同面额的含费总额。每百点中位价按面额分别计算，可能含估算手续费",
         "max_minor": 10300,
-        "merchant_count": 50,
-        "min_minor": 3830,
+        "merchant_count": 37,
+        "min_minor": 3823,
         "paginated": true,
+        "per_100_points": [
+          {
+            "median_minor_per_100": 3967,
+            "points": 100,
+            "sample_count": 4
+          },
+          {
+            "median_minor_per_100": 2805,
+            "points": 150,
+            "sample_count": 2
+          },
+          {
+            "median_minor_per_100": 2775,
+            "points": 200,
+            "sample_count": 1
+          },
+          {
+            "median_minor_per_100": 3153,
+            "points": 250,
+            "sample_count": 30
+          }
+        ],
         "plan": "codex-credits",
-        "sample_count": 50,
+        "sample_count": 37,
         "url": "https://ping4u.cc/market/brands/chatgpt/plans/codex-credits"
       },
       {
         "brand": "claude",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
-        "max_minor": 28681,
+        "max_minor": 29526,
         "merchant_count": 43,
         "min_minor": 13878,
         "paginated": true,
@@ -99,7 +121,7 @@
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
         "max_minor": 97335,
-        "merchant_count": 42,
+        "merchant_count": 43,
         "min_minor": 59740,
         "paginated": true,
         "plan": "max5x",
@@ -110,19 +132,19 @@
         "brand": "claude",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
-        "max_minor": 236900,
+        "max_minor": 215880,
         "merchant_count": 40,
         "min_minor": 80340,
         "paginated": true,
         "plan": "max20x",
-        "sample_count": 49,
+        "sample_count": 50,
         "url": "https://ping4u.cc/market/brands/claude/plans/max20x"
       },
       {
         "brand": "gemini",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
-        "max_minor": 12182,
+        "max_minor": 12028,
         "merchant_count": 47,
         "min_minor": 9972,
         "paginated": true,
@@ -134,8 +156,20 @@
         "brand": "gemini",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
+        "max_minor": 70040,
+        "merchant_count": 47,
+        "min_minor": 53425,
+        "paginated": true,
+        "plan": "ultra5x",
+        "sample_count": 50,
+        "url": "https://ping4u.cc/market/brands/gemini/plans/ultra5x"
+      },
+      {
+        "brand": "gemini",
+        "currency": "CNY",
+        "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
         "max_minor": 145230,
-        "merchant_count": 49,
+        "merchant_count": 48,
         "min_minor": 70521,
         "paginated": true,
         "plan": "ultra20x",
@@ -239,6 +273,15 @@
         "original_price": "EGP 8,799.99",
         "plan_slug": "ultra",
         "url": "https://ping4u.cc/market/official-prices/gemini/eg"
+      },
+      {
+        "approx_cny": 431.6,
+        "brand": "gemini",
+        "channel": "web",
+        "lowest_region": "BD",
+        "original_price": "BDT 8,100",
+        "plan_slug": "ultra-5x",
+        "url": "https://ping4u.cc/market/official-prices/gemini/plans/ultra-5x"
       },
       {
         "approx_cny": 195.07,
