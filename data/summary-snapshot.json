@@ -19,40 +19,40 @@
     "station_count": 43,
     "url": "https://ping4u.cc/api-transit"
   },
-  "generated_at": "2026-12-30T19:39:24Z",
+  "generated_at": "2026-12-31T06:38:05Z",
   "market": {
     "plans": [
       {
         "brand": "chatgpt",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
-        "max_minor": 11639,
-        "merchant_count": 45,
-        "min_minor": 1329,
+        "max_minor": 12360,
+        "merchant_count": 42,
+        "min_minor": 7381,
         "paginated": true,
         "plan": "plus",
-        "sample_count": 50,
+        "sample_count": 42,
         "url": "https://ping4u.cc/market/brands/chatgpt/plans/plus"
       },
       {
         "brand": "chatgpt",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
-        "max_minor": 123000,
-        "merchant_count": 47,
-        "min_minor": 97660,
+        "max_minor": 133900,
+        "merchant_count": 43,
+        "min_minor": 56650,
         "paginated": true,
         "plan": "pro200",
-        "sample_count": 50,
+        "sample_count": 47,
         "url": "https://ping4u.cc/market/brands/chatgpt/plans/pro200"
       },
       {
         "brand": "chatgpt",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
-        "max_minor": 65920,
-        "merchant_count": 47,
-        "min_minor": 59418,
+        "max_minor": 70110,
+        "merchant_count": 46,
+        "min_minor": 60549,
         "paginated": true,
         "plan": "pro100",
         "sample_count": 50,
@@ -63,7 +63,7 @@
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
         "max_minor": 37887,
-        "merchant_count": 36,
+        "merchant_count": 33,
         "min_minor": 1700,
         "paginated": true,
         "plan": "team-business",
@@ -74,53 +74,48 @@
         "brand": "chatgpt",
         "currency": "CNY",
         "disclaimer": "当前推荐首批单档代充报价，min_minor 和 max_minor 为不同面额的含费总额。每百点中位价按面额分别计算，可能含估算手续费",
-        "max_minor": 10300,
-        "merchant_count": 37,
-        "min_minor": 3823,
+        "max_minor": 43569,
+        "merchant_count": 36,
+        "min_minor": 6672,
         "paginated": true,
         "per_100_points": [
           {
-            "median_minor_per_100": 3967,
-            "points": 100,
-            "sample_count": 4
-          },
-          {
-            "median_minor_per_100": 2805,
-            "points": 150,
-            "sample_count": 2
-          },
-          {
-            "median_minor_per_100": 2775,
-            "points": 200,
-            "sample_count": 1
-          },
-          {
-            "median_minor_per_100": 3153,
+            "median_minor_per_100": 3232,
             "points": 250,
-            "sample_count": 30
+            "sample_count": 26
+          },
+          {
+            "median_minor_per_100": 3145,
+            "points": 500,
+            "sample_count": 7
+          },
+          {
+            "median_minor_per_100": 3251,
+            "points": 1000,
+            "sample_count": 3
           }
         ],
         "plan": "codex-credits",
-        "sample_count": 37,
+        "sample_count": 36,
         "url": "https://ping4u.cc/market/brands/chatgpt/plans/codex-credits"
       },
       {
         "brand": "claude",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
-        "max_minor": 29526,
-        "merchant_count": 43,
+        "max_minor": 53970,
+        "merchant_count": 36,
         "min_minor": 13878,
         "paginated": true,
         "plan": "pro",
-        "sample_count": 50,
+        "sample_count": 44,
         "url": "https://ping4u.cc/market/brands/claude/plans/pro"
       },
       {
         "brand": "claude",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
-        "max_minor": 97335,
+        "max_minor": 270375,
         "merchant_count": 43,
         "min_minor": 59740,
         "paginated": true,
@@ -132,9 +127,9 @@
         "brand": "claude",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
-        "max_minor": 215880,
-        "merchant_count": 40,
-        "min_minor": 80340,
+        "max_minor": 267697,
+        "merchant_count": 41,
+        "min_minor": 149805,
         "paginated": true,
         "plan": "max20x",
         "sample_count": 50,
@@ -144,21 +139,21 @@
         "brand": "gemini",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
-        "max_minor": 12028,
-        "merchant_count": 47,
+        "max_minor": 14906,
+        "merchant_count": 44,
         "min_minor": 9972,
         "paginated": true,
         "plan": "pro",
-        "sample_count": 50,
+        "sample_count": 44,
         "url": "https://ping4u.cc/market/brands/gemini/plans/pro"
       },
       {
         "brand": "gemini",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
-        "max_minor": 70040,
-        "merchant_count": 47,
-        "min_minor": 53425,
+        "max_minor": 83525,
+        "merchant_count": 39,
+        "min_minor": 48830,
         "paginated": true,
         "plan": "ultra5x",
         "sample_count": 50,
@@ -168,9 +163,9 @@
         "brand": "gemini",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
-        "max_minor": 145230,
-        "merchant_count": 48,
-        "min_minor": 70521,
+        "max_minor": 192750,
+        "merchant_count": 43,
+        "min_minor": 19981,
         "paginated": true,
         "plan": "ultra20x",
         "sample_count": 50,
@@ -180,9 +175,9 @@
         "brand": "grok",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
-        "max_minor": 88374,
-        "merchant_count": 31,
-        "min_minor": 18540,
+        "max_minor": 88992,
+        "merchant_count": 37,
+        "min_minor": 41339,
         "paginated": true,
         "plan": "super",
         "sample_count": 50,
@@ -191,10 +186,10 @@
     ]
   },
   "official_prices": {
-    "fx_date": "2026-12-30",
+    "fx_date": "2026-12-31",
     "highlights": [
       {
-        "approx_cny": 23.92,
+        "approx_cny": 23.95,
         "brand": "chatgpt",
         "channel": "web",
         "lowest_region": "EG",
@@ -203,7 +198,7 @@
         "url": "https://ping4u.cc/market/official-prices/chatgpt/eg"
       },
       {
-        "approx_cny": 103.69,
+        "approx_cny": 103.63,
         "brand": "chatgpt",
         "channel": "ios",
         "lowest_region": "PH",
@@ -212,7 +207,7 @@
         "url": "https://ping4u.cc/market/official-prices/chatgpt/ph"
       },
       {
-        "approx_cny": 925.8,
+        "approx_cny": 925.3,
         "brand": "chatgpt",
         "channel": "web",
         "lowest_region": "PH",
@@ -221,7 +216,7 @@
         "url": "https://ping4u.cc/market/official-prices/chatgpt/ph"
       },
       {
-        "approx_cny": 1248.43,
+        "approx_cny": 1244.93,
         "brand": "claude",
         "channel": "web",
         "lowest_region": "NZ",
@@ -230,7 +225,7 @@
         "url": "https://ping4u.cc/market/official-prices/claude/plans/max-20x"
       },
       {
-        "approx_cny": 624.2,
+        "approx_cny": 622.44,
         "brand": "claude",
         "channel": "web",
         "lowest_region": "NZ",
@@ -239,7 +234,7 @@
         "url": "https://ping4u.cc/market/official-prices/claude/plans/max-5x"
       },
       {
-        "approx_cny": 1239.61,
+        "approx_cny": 1241.25,
         "brand": "claude",
         "channel": "ios",
         "lowest_region": "EG",
@@ -248,7 +243,7 @@
         "url": "https://ping4u.cc/market/official-prices/claude/eg"
       },
       {
-        "approx_cny": 118.22,
+        "approx_cny": 118.21,
         "brand": "claude",
         "channel": "ios",
         "lowest_region": "PK",
@@ -257,7 +252,7 @@
         "url": "https://ping4u.cc/market/official-prices/claude/pk"
       },
       {
-        "approx_cny": 111.83,
+        "approx_cny": 111.56,
         "brand": "gemini",
         "channel": "web",
         "lowest_region": "ID",
@@ -266,7 +261,7 @@
         "url": "https://ping4u.cc/market/official-prices/gemini/id"
       },
       {
-        "approx_cny": 1090.85,
+        "approx_cny": 1092.3,
         "brand": "gemini",
         "channel": "web",
         "lowest_region": "EG",
@@ -275,7 +270,7 @@
         "url": "https://ping4u.cc/market/official-prices/gemini/eg"
       },
       {
-        "approx_cny": 431.6,
+        "approx_cny": 430.91,
         "brand": "gemini",
         "channel": "web",
         "lowest_region": "BD",
@@ -284,7 +279,7 @@
         "url": "https://ping4u.cc/market/official-prices/gemini/plans/ultra-5x"
       },
       {
-        "approx_cny": 195.07,
+        "approx_cny": 194.47,
         "brand": "grok",
         "channel": "ios",
         "lowest_region": "CA",
