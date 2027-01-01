@@ -19,14 +19,14 @@
     "station_count": 43,
     "url": "https://ping4u.cc/api-transit"
   },
-  "generated_at": "2027-01-01T07:06:07Z",
+  "generated_at": "2027-01-01T19:56:59Z",
   "market": {
     "plans": [
       {
         "brand": "chatgpt",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
-        "max_minor": 12463,
+        "max_minor": 12325,
         "merchant_count": 50,
         "min_minor": 7484,
         "paginated": true,
@@ -40,7 +40,7 @@
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
         "max_minor": 133900,
         "merchant_count": 45,
-        "min_minor": 97656,
+        "min_minor": 97654,
         "paginated": true,
         "plan": "pro200",
         "sample_count": 50,
@@ -52,7 +52,7 @@
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
         "max_minor": 70110,
         "merchant_count": 46,
-        "min_minor": 59691,
+        "min_minor": 59519,
         "paginated": true,
         "plan": "pro100",
         "sample_count": 50,
@@ -63,7 +63,7 @@
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
         "max_minor": 37887,
-        "merchant_count": 33,
+        "merchant_count": 35,
         "min_minor": 1765,
         "paginated": true,
         "plan": "team-business",
@@ -74,39 +74,34 @@
         "brand": "chatgpt",
         "currency": "CNY",
         "disclaimer": "当前推荐首批单档代充报价，min_minor 和 max_minor 为不同面额的含费总额。每百点中位价按面额分别计算，可能含估算手续费",
-        "max_minor": 32511,
-        "merchant_count": 46,
-        "min_minor": 3678,
+        "max_minor": 43569,
+        "merchant_count": 42,
+        "min_minor": 3958,
         "paginated": true,
         "per_100_points": [
           {
             "median_minor_per_100": 3958,
             "points": 100,
-            "sample_count": 3
-          },
-          {
-            "median_minor_per_100": 2775,
-            "points": 150,
-            "sample_count": 1
-          },
-          {
-            "median_minor_per_100": 3168,
-            "points": 250,
-            "sample_count": 33
-          },
-          {
-            "median_minor_per_100": 3279,
-            "points": 500,
-            "sample_count": 7
-          },
-          {
-            "median_minor_per_100": 3180,
-            "points": 1000,
             "sample_count": 2
+          },
+          {
+            "median_minor_per_100": 3207,
+            "points": 250,
+            "sample_count": 31
+          },
+          {
+            "median_minor_per_100": 3210,
+            "points": 500,
+            "sample_count": 6
+          },
+          {
+            "median_minor_per_100": 3251,
+            "points": 1000,
+            "sample_count": 3
           }
         ],
         "plan": "codex-credits",
-        "sample_count": 46,
+        "sample_count": 42,
         "url": "https://ping4u.cc/market/brands/chatgpt/plans/codex-credits"
       },
       {
@@ -126,11 +121,11 @@
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
         "max_minor": 139050,
-        "merchant_count": 41,
+        "merchant_count": 42,
         "min_minor": 72100,
         "paginated": true,
         "plan": "max5x",
-        "sample_count": 46,
+        "sample_count": 47,
         "url": "https://ping4u.cc/market/brands/claude/plans/max5x"
       },
       {
@@ -138,11 +133,11 @@
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
         "max_minor": 247200,
-        "merchant_count": 39,
+        "merchant_count": 40,
         "min_minor": 149805,
         "paginated": true,
         "plan": "max20x",
-        "sample_count": 48,
+        "sample_count": 49,
         "url": "https://ping4u.cc/market/brands/claude/plans/max20x"
       },
       {
@@ -151,7 +146,7 @@
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
         "max_minor": 14906,
         "merchant_count": 47,
-        "min_minor": 9765,
+        "min_minor": 9661,
         "paginated": true,
         "plan": "pro",
         "sample_count": 50,
@@ -163,7 +158,7 @@
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
         "max_minor": 84810,
         "merchant_count": 41,
-        "min_minor": 23078,
+        "min_minor": 20046,
         "paginated": true,
         "plan": "ultra5x",
         "sample_count": 50,
@@ -174,7 +169,7 @@
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
         "max_minor": 192750,
-        "merchant_count": 43,
+        "merchant_count": 42,
         "min_minor": 19981,
         "paginated": true,
         "plan": "ultra20x",
@@ -185,9 +180,9 @@
         "brand": "grok",
         "currency": "CNY",
         "disclaimer": "当前推荐前 50 条有效样本参考区间，非有货最低价，实付与库存以商家原页为准",
-        "max_minor": 88992,
-        "merchant_count": 37,
-        "min_minor": 41339,
+        "max_minor": 853252,
+        "merchant_count": 38,
+        "min_minor": 41309,
         "paginated": true,
         "plan": "super",
         "sample_count": 50,
